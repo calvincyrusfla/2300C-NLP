@@ -1,0 +1,13 @@
+body{margin:0}
+a{color:inherit}a:hover{color:#FF2E93}
+input[type=range]{accent-color:#FF2E93;width:100%;height:28px}
+*:focus-visible{outline:2px solid #00B8D4;outline-offset:3px}
+.hb-dark{--bg:#0A0814;--surface:#14112B;--card:#0A0814;--card-alt:#14112B;--border:#2A2545;--border-strong:#4A4370;--text:#F4F2FA;--text-2:#C9C6DC;--text-3:#A9A6C0;--pink:#FF7AB8;--yellow:#FFE27A;--green:#39FF88;--cyan:#5CEBFF;--violet:#B87AFF;--red:#F87171;--nav:rgba(10,8,20,0.88);--chip:rgba(176,38,255,0.14);--tile:#2E2C40;--tile-2:#3A3850;--shadow:0 16px 40px rgba(0,0,0,0.45);--hero:radial-gradient(ellipse 60% 55% at 85% 15%, rgba(176,38,255,0.30), transparent 70%), radial-gradient(ellipse 45% 40% at 5% 95%, rgba(0,229,255,0.16), transparent 70%), #0A0814}
+.hb-light{--bg:#FFFFFF;--surface:#F4F2FA;--card:#FFFFFF;--card-alt:#F7F5FC;--border:#E4E1EF;--border-strong:#CFC9E3;--text:#14112B;--text-2:#3F3B57;--text-3:#5E5A75;--pink:#C2186B;--yellow:#8A6100;--green:#0F7A3D;--cyan:#00728A;--violet:#7A1FD1;--red:#B91C1C;--nav:rgba(255,255,255,0.9);--chip:rgba(176,38,255,0.08);--tile:#E7E4F0;--tile-2:#DCD8EA;--shadow:0 16px 40px rgba(20,17,43,0.14);--hero:radial-gradient(ellipse 60% 55% at 85% 15%, rgba(176,38,255,0.14), transparent 70%), radial-gradient(ellipse 45% 40% at 5% 95%, rgba(0,229,255,0.12), transparent 70%), #FFFFFF}
+/* Theme toggle icon: sun shows in dark mode, moon in light mode */
+.hb-dark .icon-moon, .hb-light .icon-sun { display: none }
+html { scroll-behavior: smooth }
+section[id], #faq { scroll-margin-top: 88px }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+body { background: #0A0814 }
+body:has(.hb-light) { background: #FFFFFF }
