@@ -77,7 +77,8 @@ let modelReady = false;
 
 function setProgress({ progress = 0, message = 'Loading language model' }) {
   const pct = Math.max(0, Math.min(100, Math.round(progress * 100)));
-  $('status-text').textContent = `${message.replace(/[.…]+$/, '')}… ${pct}%`;
+  // nlp.js messages may already end in "… 38%": strip that before adding the percentage once.
+  $('status-text').textContent = `${message.replace(/\s*(?:[.…]+\s*\d+%)?[.…\s]*$/, '')}… ${pct}%`;
   $('status-bar').setAttribute('aria-valuenow', String(pct));
   $('status-bar').firstElementChild.style.width = pct + '%';
 }
