@@ -11,3 +11,50 @@ section[id], #faq { scroll-margin-top: 88px }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
 body { background: #0A0814 }
 body:has(.hb-light) { background: #FFFFFF }
+
+/* ---------- Find Your Fit page ---------- */
+#page [hidden] { display: none !important }
+.hb-dark{--cat-1:#FF6FB1;--cat-2:#FF9F43;--cat-3:#C3CAD9;--cat-4:#FFE066;--cat-5:#B98CFF;--cat-6:#4FE3F5;--cat-7:#5BEA8C;--cat-8:#FF6B6B;--cat-9:#7FA6FF;--pos:#39FF88;--pos-bg:rgba(57,255,136,0.14);--neu:#C9C3E6;--neu-bg:rgba(184,122,255,0.16);--neg:#FF8A8A;--neg-bg:rgba(248,113,113,0.16);--bar-pos:#22C55E;--bar-neu:#9A92C4;--bar-neg:#F87171}
+.hb-light{--cat-1:#C2186B;--cat-2:#B84E00;--cat-3:#55607A;--cat-4:#8A6100;--cat-5:#7A1FD1;--cat-6:#00728A;--cat-7:#0F7A3D;--cat-8:#B91C1C;--cat-9:#1D4ED8;--pos:#0F7A3D;--pos-bg:rgba(15,122,61,0.10);--neu:#4F4870;--neu-bg:rgba(122,31,209,0.08);--neg:#B91C1C;--neg-bg:rgba(185,28,28,0.08);--bar-pos:#16A34A;--bar-neu:#7C74A8;--bar-neg:#DC2626}
+.fyf-input{box-sizing:border-box;min-height:52px;border-radius:14px;border:1px solid var(--border-strong);background:var(--card);color:var(--text);padding:0 18px;font:400 16px Inter,system-ui,sans-serif;min-width:0;width:100%}
+.fyf-input::placeholder{color:var(--text-3)}
+.fyf-textarea{padding:14px 18px;line-height:1.55;resize:vertical;min-height:150px}
+.fyf-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border:0;border-radius:9999px;background:linear-gradient(135deg,#FF2E93,#B026FF);color:#FFFFFF;font:600 16px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(255,46,147,0.25)}
+.fyf-btn-outline{align-self:flex-start;min-height:44px;padding:0 20px;border-radius:9999px;border:2px solid var(--border-strong);background:transparent;color:var(--text);font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+.fyf-chip{min-height:44px;padding:0 16px;border-radius:9999px;border:1px solid var(--border-strong);background:var(--chip);color:var(--text-2);font:500 14px Inter,system-ui,sans-serif;cursor:pointer;text-align:left;max-width:100%}
+.fyf-chip:hover:not(:disabled){border-color:#FF2E93;color:var(--text)}
+.fyf-btn:disabled,.fyf-chip:disabled{opacity:0.5;cursor:not-allowed;box-shadow:none}
+.fyf-progress{height:10px;border-radius:9999px;background:var(--surface);overflow:hidden;border:1px solid var(--border)}
+.fyf-progress-fill{height:100%;border-radius:9999px;background:linear-gradient(90deg,#FF2E93,#B026FF,#00E5FF);transition:width .25s ease}
+.fyf-results{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.fyf-card{background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;height:100%;box-sizing:border-box}
+.fyf-card img,.fyf-card .fyf-img-fallback{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
+.fyf-img-fallback{background:linear-gradient(135deg,rgba(255,46,147,0.25),rgba(176,38,255,0.25),rgba(0,229,255,0.2))}
+.fyf-card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.fyf-rank{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 6px;box-sizing:border-box;border-radius:9999px;background:var(--text);color:var(--bg);font-size:13px;font-weight:700}
+.fyf-cat{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--text-2)}
+.fyf-score-track{height:6px;border-radius:9999px;background:var(--surface);overflow:hidden}
+.fyf-score-fill{height:100%;border-radius:9999px;background:linear-gradient(90deg,#FF2E93,#B026FF)}
+.fyf-plot-wrap{position:relative;width:100%;background:var(--surface);border-radius:14px}
+.fyf-plot-wrap svg{display:block;width:100%;height:auto;overflow:visible}
+.fyf-pt{cursor:pointer;outline:none}
+.fyf-pt .mk{stroke:var(--card);stroke-width:1.5;transition:opacity .2s}
+.fyf-pt:hover .mk,.fyf-pt:focus .mk{stroke:var(--text);stroke-width:2.5}
+.fyf-pt:focus-visible .hit{stroke:#00B8D4;stroke-width:2.5;fill:none}
+.fyf-dim .mk{opacity:0.45}
+.fyf-ring{fill:none;stroke:var(--text);stroke-width:2}
+.fyf-link{stroke:var(--text-3);stroke-width:1.25;stroke-dasharray:4 4;fill:none}
+.fyf-ranklabel{font:700 13px Inter,system-ui,sans-serif;fill:var(--text);paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.fyf-qlabel{font:700 14px Inter,system-ui,sans-serif;fill:var(--text);paint-order:stroke;stroke:var(--surface);stroke-width:5px;stroke-linejoin:round;pointer-events:none}
+.fyf-axis{font:500 11px Inter,system-ui,sans-serif;fill:var(--text-3)}
+.fyf-tip{position:absolute;z-index:2;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--card-alt);color:var(--text);border:1px solid var(--border-strong);border-radius:10px;padding:8px 12px;font-size:13px;line-height:1.4;box-shadow:var(--shadow);max-width:220px;width:max-content}
+.fyf-legend{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--text-2)}
+.fyf-legend li{display:inline-flex;align-items:center;gap:6px}
+.fyf-badge{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:9999px;font-size:20px;font-weight:700}
+.fyf-badge.positive{background:var(--pos-bg);color:var(--pos)}
+.fyf-badge.neutral{background:var(--neu-bg);color:var(--neu)}
+.fyf-badge.negative{background:var(--neg-bg);color:var(--neg)}
+@media (prefers-reduced-motion: reduce){.fyf-progress-fill,.fyf-pt .mk{transition:none}}
+@media (min-width: 1040px){.fyf-sticky{position:sticky;top:96px}}
+/* On phones the wrapped nav is tall: let it scroll away instead of covering a quarter of the screen */
+@media (max-width: 767px) { header { position: static !important } }

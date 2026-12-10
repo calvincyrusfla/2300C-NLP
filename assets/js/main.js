@@ -3,6 +3,7 @@
 
   // Theme toggle (dark by default, remembered per visitor)
   var toggle = document.getElementById('theme-toggle');
+  if (!page || !toggle) return;
   function applyTheme(theme) {
     page.className = theme === 'light' ? 'hb-light' : 'hb-dark';
     toggle.setAttribute('aria-label', theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
@@ -19,6 +20,7 @@
   // Fee savings calculator
   var $ = function (id) { return document.getElementById(id); };
   var price = $('calc-price'), orders = $('calc-orders'), ship = $('calc-ship'), offsite = $('calc-offsite'), adsBtn = $('calc-ads');
+  if (!price || !orders || !ship || !offsite || !adsBtn) return; // page has no calculator
   var ads = true;
   var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
 

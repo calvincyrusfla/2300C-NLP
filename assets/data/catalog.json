@@ -1,0 +1,482 @@
+[
+  {
+    "id": "holo-prism-bodysuit",
+    "title": "Holo Prism Cutout Bodysuit",
+    "maker": "Velvet Mirage Studio",
+    "category": "Bodysuits & Sets",
+    "price": 78,
+    "description": "A stretchy holographic bodysuit that flashes rainbow under stage lights, with mirror-tile trim along the neckline. Made to be the shiniest outfit in the crowd at main stage.",
+    "tags": [
+      "holographic",
+      "bodysuit",
+      "shiny",
+      "rainbow",
+      "stage outfit"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "rhinestone-fringe-set",
+    "title": "Rhinestone Fringe Two-Piece",
+    "maker": "Velvet Mirage Studio",
+    "category": "Bodysuits & Sets",
+    "price": 145,
+    "description": "Hand-set crystal rhinestones on a bralette and high-waist skirt, with dangling bead fringe that sways when you move. Light, airy fabric keeps it sun-ready for bright afternoon sets.",
+    "tags": [
+      "rhinestones",
+      "crystals",
+      "fringe",
+      "two-piece",
+      "glam"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "mirrorball-chainmail-top",
+    "title": "Mirrorball Chainmail Crop Top",
+    "maker": "Ringlock Forge",
+    "category": "Chainmail",
+    "price": 188,
+    "description": "Thousands of hand-linked aluminum rings with tiny mirror scales that throw sparkles across the dance floor. Lightweight metal drapes like fabric and catches every laser.",
+    "tags": [
+      "chainmail",
+      "mirror",
+      "sparkle",
+      "crop top",
+      "metal"
+    ],
+    "image": "assets/img/chainmail-halter.svg"
+  },
+  {
+    "id": "playa-linen-wrap-set",
+    "title": "Breathable Linen Wrap Set",
+    "maker": "Dust Devil Threads",
+    "category": "Bodysuits & Sets",
+    "price": 96,
+    "description": "Loose gauzy linen wrap top and flowy pants built for 100-degree afternoons on the playa. Airflow everywhere, dries fast after a misting, and shakes off fine dust easily.",
+    "tags": [
+      "linen",
+      "breathable",
+      "lightweight",
+      "heat",
+      "dust"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "sun-veil-wide-brim-hat",
+    "title": "Sun Veil Wide-Brim Hat",
+    "maker": "Sunspire Headwear",
+    "category": "Headwear",
+    "price": 64,
+    "description": "Packable wide-brim hat with a detachable mesh veil that shades your face and neck from harsh midday sun. Ventilated crown keeps your head cool while you wander between stages.",
+    "tags": [
+      "sun hat",
+      "shade",
+      "wide brim",
+      "uv protection",
+      "packable"
+    ],
+    "image": "assets/img/crochet-set.svg"
+  },
+  {
+    "id": "mesh-crochet-cover-up",
+    "title": "Open-Weave Crochet Cover-Up",
+    "maker": "Cosmic Crochet Co",
+    "category": "Crochet",
+    "price": 58,
+    "description": "Airy cotton crochet duster with a wide open weave, so a hot breeze passes right through. Throw it over a bikini top for scorching day sets without overheating.",
+    "tags": [
+      "crochet",
+      "cover-up",
+      "cotton",
+      "airy",
+      "summer"
+    ],
+    "image": "assets/img/crochet-set.svg"
+  },
+  {
+    "id": "dust-shield-face-gaiter",
+    "title": "Dust Shield Neck Gaiter",
+    "maker": "Trailmix Gear Co",
+    "category": "Accessories",
+    "price": 22,
+    "description": "Moisture-wicking gaiter with a fine filter layer to keep blowing grit out of your nose and mouth during whiteouts. Pull it up as a sun mask when shade is scarce.",
+    "tags": [
+      "gaiter",
+      "dust mask",
+      "sun protection",
+      "wicking",
+      "windstorm"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "faux-fur-festival-coat",
+    "title": "Rainbow Faux Fur Coat",
+    "maker": "Nightshade Furs",
+    "category": "Outerwear",
+    "price": 245,
+    "description": "Full-length shaggy faux fur coat in a rainbow gradient, lined with satin and stuffed with deep pockets. Your best friend when temperatures drop after midnight on the plains.",
+    "tags": [
+      "faux fur",
+      "coat",
+      "warm",
+      "rainbow",
+      "night"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "sherpa-spirit-hood",
+    "title": "Sherpa Bear Ear Hood",
+    "maker": "Nightshade Furs",
+    "category": "Headwear",
+    "price": 48,
+    "description": "Plush sherpa hood with little bear ears and long scarf tails that wrap around your neck. Keeps you toasty during freezing sunrise sets without needing a full jacket.",
+    "tags": [
+      "hood",
+      "sherpa",
+      "ears",
+      "cozy",
+      "sunrise"
+    ],
+    "image": "assets/img/crochet-set.svg"
+  },
+  {
+    "id": "chunky-knit-leg-warmers",
+    "title": "Chunky Crochet Leg Warmers",
+    "maker": "Cosmic Crochet Co",
+    "category": "Crochet",
+    "price": 36,
+    "description": "Thick acrylic crochet leg warmers that slide over boots to trap heat when the evening chill rolls in. Soft, stretchy, and fluffy enough to dance in until dawn.",
+    "tags": [
+      "leg warmers",
+      "chunky",
+      "crochet",
+      "chilly nights",
+      "boots"
+    ],
+    "image": "assets/img/crochet-set.svg"
+  },
+  {
+    "id": "fleece-lined-kimono",
+    "title": "Fleece-Lined Velvet Kimono",
+    "maker": "Velvet Mirage Studio",
+    "category": "Outerwear",
+    "price": 132,
+    "description": "Crushed velvet kimono with a warm fleece lining and roomy sleeves for layering over any outfit. Perfect for brisk mountain nights when the wind picks up between sets.",
+    "tags": [
+      "kimono",
+      "velvet",
+      "fleece",
+      "layering",
+      "warm"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "uv-reactive-crochet-bikini",
+    "title": "UV Neon Crochet Bikini",
+    "maker": "Glowmoth Workshop",
+    "category": "Crochet",
+    "price": 64,
+    "description": "Crocheted from neon yarn that lights up bright under blacklight, in electric green and hot pink. Lights up the dark tent like a highlighter you can wear.",
+    "tags": [
+      "uv reactive",
+      "neon",
+      "blacklight",
+      "crochet",
+      "bikini"
+    ],
+    "image": "assets/img/crochet-set.svg"
+  },
+  {
+    "id": "glow-wire-halo-crown",
+    "title": "Glow Wire Halo Crown",
+    "maker": "Glowmoth Workshop",
+    "category": "Headwear",
+    "price": 42,
+    "description": "A crown of flexible el-wire spikes that pulse in three modes from a tiny battery pack. Makes you easy to spot in a dark crowd at a late-night show.",
+    "tags": [
+      "el wire",
+      "light up",
+      "crown",
+      "halo",
+      "battery"
+    ],
+    "image": "assets/img/chainmail-halter.svg"
+  },
+  {
+    "id": "phosphor-print-mesh-top",
+    "title": "Glow-in-the-Dark Mesh Top",
+    "maker": "Patchwork Pixie",
+    "category": "Bodysuits & Sets",
+    "price": 44,
+    "description": "Sheer mesh top screen-printed with phosphorescent constellations that charge in daylight and softly glow for hours after sunset. A subtle shimmer for night sets.",
+    "tags": [
+      "glow in the dark",
+      "mesh",
+      "stars",
+      "night",
+      "printed"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "blacklight-patch-pack",
+    "title": "Blacklight Mushroom Patch Pack",
+    "maker": "Patchwork Pixie",
+    "category": "Pins & Patches",
+    "price": 18,
+    "description": "Set of three embroidered mushroom patches stitched with fluorescent thread that pops under UV. Iron them on a jacket or bag to make it shine in the dark.",
+    "tags": [
+      "patches",
+      "mushroom",
+      "fluorescent",
+      "uv",
+      "iron-on"
+    ],
+    "image": "assets/img/kandi-cuffs.svg"
+  },
+  {
+    "id": "clear-vinyl-rain-poncho",
+    "title": "Iridescent Rain Poncho",
+    "maker": "Puddle Hop Supply",
+    "category": "Outerwear",
+    "price": 38,
+    "description": "A waterproof poncho in clear oil-slick vinyl that keeps you dry through sudden downpours while showing off your outfit underneath. Folds into its own pocket.",
+    "tags": [
+      "poncho",
+      "waterproof",
+      "iridescent",
+      "packable",
+      "storm"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "waterproof-bucket-hat",
+    "title": "Sealed-Seam Bucket Hat",
+    "maker": "Puddle Hop Supply",
+    "category": "Headwear",
+    "price": 34,
+    "description": "Bucket hat with taped seams and a water-repellent shell so drizzle beads right off. Built for soggy weekends when the campground turns to mud.",
+    "tags": [
+      "bucket hat",
+      "water repellent",
+      "drizzle",
+      "mud",
+      "weatherproof"
+    ],
+    "image": "assets/img/crochet-set.svg"
+  },
+  {
+    "id": "dry-bag-hip-pack",
+    "title": "Roll-Top Dry Bag Hip Pack",
+    "maker": "Trailmix Gear Co",
+    "category": "Accessories",
+    "price": 46,
+    "description": "A roll-top hip pack that seals out wet weather to protect your phone, cash and wristband. Survives a stormy set or a splash in the lake.",
+    "tags": [
+      "dry bag",
+      "hip pack",
+      "waterproof",
+      "phone",
+      "weather"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "flow-flare-pants",
+    "title": "Flowy Bell Flare Pants",
+    "maker": "Dust Devil Threads",
+    "category": "Bodysuits & Sets",
+    "price": 68,
+    "description": "Soft four-way stretch flares with a high fold-over waistband that never digs in. Made for dancing all night, they move with you through every drop.",
+    "tags": [
+      "flare pants",
+      "stretch",
+      "comfortable",
+      "dancing",
+      "high waist"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "cushioned-rave-socks",
+    "title": "Cushioned Shuffle Socks",
+    "maker": "Bead Bunny Kandi",
+    "category": "Accessories",
+    "price": 16,
+    "description": "Thick padded crew socks with arch support and a breathable knit to save your feet after twelve hours of shuffling. Fun checkerboard pattern in pastel colors.",
+    "tags": [
+      "socks",
+      "cushioned",
+      "shuffling",
+      "feet",
+      "all night"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "seamless-movement-bodysuit",
+    "title": "Seamless Movement Bodysuit",
+    "maker": "Velvet Mirage Studio",
+    "category": "Bodysuits & Sets",
+    "price": 72,
+    "description": "A second-skin bodysuit knitted without seams so nothing chafes while you jump, spin and stomp. Sweat-wicking and supportive from the first opener to the closing track.",
+    "tags": [
+      "bodysuit",
+      "seamless",
+      "no chafe",
+      "sweat wicking",
+      "activewear"
+    ],
+    "image": "assets/img/bodysuit.svg"
+  },
+  {
+    "id": "plur-trade-singles-pack",
+    "title": "PLUR Trade Singles Pack",
+    "maker": "Bead Bunny Kandi",
+    "category": "Kandi",
+    "price": 12,
+    "description": "Twenty stretchy pony-bead singles spelling out happy words, ready to swap with new friends in the crowd. Peace, love, unity and respect, one bracelet at a time.",
+    "tags": [
+      "kandi",
+      "singles",
+      "trading",
+      "plur",
+      "beads"
+    ],
+    "image": "assets/img/kandi-cuffs.svg"
+  },
+  {
+    "id": "3d-kandi-cuff",
+    "title": "Rainbow 3D Kandi Cuff",
+    "maker": "Bead Bunny Kandi",
+    "category": "Kandi",
+    "price": 38,
+    "description": "A chunky multi-layer cuff of pony beads woven in a rainbow stitch that stacks up your forearm. A statement piece for gifting to your rave family.",
+    "tags": [
+      "kandi cuff",
+      "3d",
+      "pony beads",
+      "rainbow",
+      "gift"
+    ],
+    "image": "assets/img/kandi-cuffs.svg"
+  },
+  {
+    "id": "perler-pin-friendship-set",
+    "title": "Perler Bead Friendship Pins",
+    "maker": "Patchwork Pixie",
+    "category": "Pins & Patches",
+    "price": 14,
+    "description": "Tiny fused-bead pins shaped like hearts, aliens and smiley faces, made for handing out to strangers who become friends. Clip them on totems, lanyards or hats.",
+    "tags": [
+      "perler",
+      "pins",
+      "friendship",
+      "gifting",
+      "bead art"
+    ],
+    "image": "assets/img/kandi-cuffs.svg"
+  },
+  {
+    "id": "led-smart-poi",
+    "title": "LED Smart Poi Pair",
+    "maker": "Orbit Flow Lab",
+    "category": "Flow Toys",
+    "price": 96,
+    "description": "Rechargeable LED poi with dozens of color palettes and a soft leash that is gentle on beginners. Spin trails of light in the open field after dark.",
+    "tags": [
+      "poi",
+      "led",
+      "spinning",
+      "rechargeable",
+      "flow arts"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "collapsible-polypro-hoop",
+    "title": "Collapsible Polypro Dance Hoop",
+    "maker": "Orbit Flow Lab",
+    "category": "Flow Toys",
+    "price": 58,
+    "description": "A taped polypro hoop that pops apart into a small loop for travel. Grippy and responsive for tricks on the lawn, it packs right into a backpack.",
+    "tags": [
+      "hoop",
+      "hula hoop",
+      "travel",
+      "polypro",
+      "tricks"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "fiber-optic-levitation-wand",
+    "title": "Fiber Optic Levi Wand",
+    "maker": "Glowmoth Workshop",
+    "category": "Flow Toys",
+    "price": 44,
+    "description": "A floating levitation wand bursting with fiber-optic strands that shimmer as it orbits your hands. Mesmerizing to watch and easy to learn in an afternoon.",
+    "tags": [
+      "levi wand",
+      "fiber optic",
+      "levitation",
+      "light toy",
+      "beginner"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "hydration-pack-cover",
+    "title": "Fuzzy Hydration Pack Cover",
+    "maker": "Nightshade Furs",
+    "category": "Accessories",
+    "price": 40,
+    "description": "A furry slipcover that turns a plain water backpack into a fluffy pastel creature. Zips over most two-liter packs so staying hydrated looks cute.",
+    "tags": [
+      "hydration pack",
+      "cover",
+      "furry",
+      "water",
+      "backpack"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "anti-theft-fanny-pack",
+    "title": "Hidden-Zip Fanny Pack",
+    "maker": "Trailmix Gear Co",
+    "category": "Accessories",
+    "price": 34,
+    "description": "A slim crossbody belt bag with a secret back zipper so pickpockets cannot reach your phone in a packed crowd. Holds keys, lip balm and a portable charger.",
+    "tags": [
+      "fanny pack",
+      "belt bag",
+      "anti theft",
+      "crowd",
+      "storage"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  },
+  {
+    "id": "earplug-keychain-case",
+    "title": "Aluminum Earplug Keychain Case",
+    "maker": "Ringlock Forge",
+    "category": "Accessories",
+    "price": 24,
+    "description": "A tiny screw-top aluminum capsule that clips to your keys and protects a pair of high-fidelity earplugs. Save your hearing near the speakers without losing the tiny buds.",
+    "tags": [
+      "earplugs",
+      "hearing protection",
+      "keychain",
+      "case",
+      "speakers"
+    ],
+    "image": "assets/img/vendor-village.svg"
+  }
+]

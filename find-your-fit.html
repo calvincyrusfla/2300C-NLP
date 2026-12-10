@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Your Fit: Semantic Search for Festival Gear | The Headie Bazaar</title>
+<meta name="description" content="Describe the look you want and find handmade festival wear, kandi and gear by meaning, not keywords. An in-browser NLP demo with semantic search and review sentiment.">
+<meta name="theme-color" content="#0A0814">
+<meta property="og:title" content="Find Your Fit | The Headie Bazaar">
+<meta property="og:description" content="Semantic search and review sentiment for handmade festival gear, running entirely in your browser.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div id="page" class="hb-dark" style="font-family: Inter, system-ui, sans-serif; color: var(--text); background: var(--bg); width: 100%; overflow-x: clip">
+
+  <!-- NAV -->
+  <header style="position: sticky; top: 0; z-index: 10; background: var(--nav); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border)">
+    <nav aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 12px 24px; min-height: 72px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+      <a href="index.html" aria-label="The Headie Bazaar home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text)">
+        <svg aria-hidden="true" width="42" height="42" viewBox="0 0 40 40"><defs><linearGradient id="lgNav" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E93"></stop><stop offset="0.5" stop-color="#B026FF"></stop><stop offset="1" stop-color="#00E5FF"></stop></linearGradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#lgNav)"></rect><path d="M11 16.5 L15.5 11 H24.5 L29 16.5 L20 30 Z" fill="#FFFFFF"></path><path d="M11 16.5 H29 M15.5 11 L18 16.5 L20 30 L22 16.5 L24.5 11" fill="none" stroke="#B026FF" stroke-width="1.3" stroke-linejoin="round"></path><path d="M31 5.5 l1 2.5 l2.5 1 l-2.5 1 l-1 2.5 l-1 -2.5 l-2.5 -1 l2.5 -1 z" fill="#FFD23F"></path></svg>
+        <span style="display: flex; flex-direction: column; line-height: 1; gap: 3px">
+          <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.32em; color: var(--text-3)">THE</span>
+          <span style="font-family: 'DM Serif Display', serif; font-size: 25px">Headie <span style="font-style: italic; background: linear-gradient(90deg, #FF2E93, #B026FF 55%, #00B8D4); -webkit-background-clip: text; background-clip: text; color: transparent">Bazaar</span></span>
+        </span>
+      </a>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; font-size: 15px; font-weight: 500">
+        <a href="index.html#how" style="text-decoration: none; color: var(--text-2)">How It Works</a>
+        <a href="index.html#why" style="text-decoration: none; color: var(--text-2)">Why Headie</a>
+        <a href="index.html#fees" style="text-decoration: none; color: var(--text-2)">Fees</a>
+        <a href="index.html#stories" style="text-decoration: none; color: var(--text-2)">Maker Stories</a>
+        <a href="index.html#faq" style="text-decoration: none; color: var(--text-2)">FAQ</a>
+        <a href="find-your-fit.html" aria-current="page" style="text-decoration: none; color: var(--text); font-weight: 600; box-shadow: inset 0 -2px 0 #FF2E93">Find Your Fit</a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px; font-size: 15px">
+        <a href="#search" style="text-decoration: none; color: var(--text-3)">Shopping for fits? →</a>
+        <button type="button" id="theme-toggle" aria-label="Switch to light theme" style="width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--border-strong); background: transparent; color: var(--text); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+          
+            <svg class="icon-sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          
+            <svg class="icon-moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+        </button>
+        <a href="index.html#signin" style="text-decoration: none; font-weight: 600; color: var(--text)">Sign In</a>
+        <a href="index.html#open" style="text-decoration: none; color: #FFFFFF; font-weight: 600; padding: 12px 22px; border-radius: 9999px; background: linear-gradient(135deg, #FF2E93, #B026FF); min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Open Your Shop</a>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+  <!-- HERO + MODEL STATUS -->
+  <section id="top" style="padding: 80px 24px 64px; background: var(--hero)">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+      <div style="flex: 3 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+        <span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 9999px; border: 1px solid var(--border-strong); background: var(--chip); font-size: 14px; font-weight: 500; color: var(--text-2)">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#FFB800" stroke="none"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path></svg>
+          NLP class project · runs entirely in your browser
+        </span>
+        <h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(44px, 6vw, 76px); line-height: 1.04; letter-spacing: -0.01em">Describe the Vibe. <span style="background: linear-gradient(90deg, #FF2E93, #B026FF 45%, #00B8D4); -webkit-background-clip: text; background-clip: text; color: transparent; font-style: italic">Find Your Fit.</span></h1>
+        <p style="margin: 0; font-size: 20px; line-height: 1.6; color: var(--text-2); max-width: 580px">Search handmade festival gear by meaning, not keywords. Type what you're picturing and a small language model ranks every listing by how close it is to your idea.</p>
+      </div>
+
+      <div style="flex: 2 1 380px; min-width: 0; border-radius: 24px; padding: 2px; background: linear-gradient(135deg, #FF2E93, #B026FF, #00E5FF, #39FF88); box-shadow: var(--shadow)">
+        <div id="model-status" style="border-radius: 22px; background: var(--card-alt); padding: 24px; display: flex; flex-direction: column; gap: 14px">
+          <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan)">Model status</span>
+          <p id="status-text" role="status" aria-live="polite" style="margin: 0; font-size: 17px; font-weight: 600">Loading language model… 0%</p>
+          <div id="status-bar" class="fyf-progress" role="progressbar" aria-label="Model loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="fyf-progress-fill" style="width: 0%"></div></div>
+          <p id="status-note" style="margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-3)">About 34 MB, downloaded once from the Hugging Face Hub and cached by your browser, so the next visit starts almost instantly. The model runs on your device: nothing you type leaves this page.</p>
+          <div id="status-error" hidden style="display: flex; flex-direction: column; gap: 12px">
+            <p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--red)"><strong>The model didn't load.</strong> <span id="status-error-detail">Check your connection and try again.</span></p>
+            <button type="button" id="status-retry" class="fyf-btn-outline">Reload page</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEMANTIC SEARCH -->
+  <section id="search" style="padding: 96px 24px; background: var(--surface)">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink)">Semantic search</span>
+        <h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.12">What Are You Dreaming Up?</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--text-2)">Describe a look, a feeling or a festival. You don't need the exact words a maker used.</p>
+      </div>
+
+      <form id="search-form" role="search" style="display: flex; flex-direction: column; gap: 16px">
+        <label for="search-input" style="font-size: 15px; font-weight: 600">Describe what you're looking for</label>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <input id="search-input" type="search" autocomplete="off" maxlength="200" placeholder="e.g. sparkly outfit for a desert festival" class="fyf-input" style="flex: 1 1 320px">
+          <button type="submit" id="search-btn" class="fyf-btn" disabled>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>
+            Find matches
+          </button>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+          <span id="examples-label" style="font-size: 14px; color: var(--text-3)">Try:</span>
+          <div id="example-chips" role="group" aria-labelledby="examples-label" style="display: flex; flex-wrap: wrap; gap: 10px">
+            <button type="button" class="fyf-chip" disabled>sparkly outfit for a desert festival</button>
+            <button type="button" class="fyf-chip" disabled>something warm for cold night sets</button>
+            <button type="button" class="fyf-chip" disabled>glows under blacklight</button>
+            <button type="button" class="fyf-chip" disabled>comfy gear for dancing all night</button>
+            <button type="button" class="fyf-chip" disabled>gifts to trade with new friends</button>
+          </div>
+        </div>
+      </form>
+
+      <p id="search-status" aria-live="polite" style="margin: 0; font-size: 15px; color: var(--text-2)"></p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+        <div style="flex: 1 1 560px; min-width: 0">
+          <ol id="results" class="fyf-results" aria-label="Closest listings"></ol>
+          <div id="results-empty" style="background: var(--card); border: 1px dashed var(--border-strong); border-radius: 20px; padding: 40px 28px; text-align: center; display: flex; flex-direction: column; gap: 10px; align-items: center">
+            <svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B026FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path></svg>
+            <p style="margin: 0; font-size: 17px; font-weight: 600">Your matches will land here</p>
+            <p style="margin: 0; font-size: 15px; color: var(--text-3); max-width: 380px">Pick an example above or write your own. The six closest listings show up with how well each one matches.</p>
+          </div>
+        </div>
+
+        <figure class="fyf-sticky" style="flex: 1 1 440px; min-width: 0; margin: 0; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow)">
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan)">Embedding map</span>
+            <h3 id="plot-title" style="margin: 0; font-size: 22px; font-weight: 700">Where Your Search Lands</h3>
+          </div>
+          <div id="plot-wrap" class="fyf-plot-wrap">
+            <svg id="plot" role="group" aria-labelledby="plot-title" aria-describedby="plot-caption" viewBox="0 0 600 440" preserveAspectRatio="xMidYMid meet"></svg>
+            <div id="plot-tip" class="fyf-tip" hidden></div>
+          </div>
+          <ul id="plot-legend" class="fyf-legend" aria-label="Categories"></ul>
+          <figcaption id="plot-caption" style="font-size: 13px; line-height: 1.55; color: var(--text-3)">Every dot is a listing. The map is a PCA projection of 384-dimensional GTE sentence embeddings down to 2D, so nearby dots are usually similar, but distances here are approximate. The ranking itself uses the full 384 dimensions.<span id="plot-variance"></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SENTIMENT -->
+  <section id="reviews" style="padding: 96px 24px; background: var(--bg)">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+      <div style="text-align: center; display: flex; flex-direction: column; gap: 14px; align-items: center">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green)">Review sentiment</span>
+        <h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.12">How Did That Order Land?</h2>
+        <p style="margin: 0; font-size: 18px; color: var(--text-2); max-width: 640px">Paste a customer review and a classifier trained on thousands of product reviews reads the tone: positive, neutral or negative.</p>
+      </div>
+      <div style="border-radius: 24px; padding: 2px; background: linear-gradient(135deg, #FF2E93, #B026FF, #00E5FF, #39FF88); box-shadow: var(--shadow)">
+        <div style="background: var(--card-alt); border-radius: 22px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+          <form id="sentiment-form" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+            <label for="review-input" style="font-size: 15px; font-weight: 600">Customer review</label>
+            <textarea id="review-input" rows="6" maxlength="2000" placeholder="Paste a review, e.g. “Arrived fast and the rhinestones caught every light. Obsessed.”" class="fyf-input fyf-textarea"></textarea>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+              <span id="samples-label" style="font-size: 14px; color: var(--text-3)">Sample reviews:</span>
+              <div id="sample-chips" role="group" aria-labelledby="samples-label" style="display: flex; flex-wrap: wrap; gap: 10px"></div>
+            </div>
+            <button type="submit" id="analyze-btn" class="fyf-btn" style="align-self: flex-start" disabled>Analyze</button>
+          </form>
+          <div id="sentiment-result" aria-live="polite" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px; justify-content: center">
+            <p id="sentiment-empty" style="margin: 0; font-size: 15px; color: var(--text-3); text-align: center">Results show up here after you hit Analyze.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works" style="padding: 96px 24px; background: var(--surface)">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+        <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--violet)">How it works</span>
+        <h2 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(34px, 4vw, 52px); line-height: 1.12">No Server, No API Calls</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: var(--text-2)">Everything runs client-side with Transformers.js on ONNX Runtime Web. The library loads from jsDelivr and the model weights from the Hugging Face Hub, downloaded once and cached by your browser. Your text is processed on your device and never sent anywhere.</p>
+      </div>
+      <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 24px">
+        <li style="flex: 1 1 200px; min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-size: 14px; font-weight: 700; color: var(--pink)">01</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 700">Sentence embeddings</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-2)"><code>gte-small</code> (General Text Embeddings) turns each listing (title, description and tags) and your query into a 384-dim vector: token embeddings are mean-pooled, then L2-normalized to length 1.</p>
+        </li>
+        <li style="flex: 1 1 200px; min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-size: 14px; font-weight: 700; color: var(--yellow)">02</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 700">Cosine similarity</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-2)">Because the vectors are unit length, cosine similarity is just a dot product. Listings are sorted by that score (−1 to 1, higher is closer) and the top six are shown.</p>
+        </li>
+        <li style="flex: 1 1 200px; min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-size: 14px; font-weight: 700; color: var(--cyan)">03</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 700">PCA to 2D</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-2)">Your browser runs PCA over the 30 catalog vectors and the map projects them onto the top two principal components. Your query is projected with the same components, so it lands in the same space. Two axes can't hold 384 dimensions, so the map is a rough guide.</p>
+        </li>
+        <li style="flex: 1 1 200px; min-width: 0; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-size: 14px; font-weight: 700; color: var(--green)">04</span>
+          <h3 style="margin: 0; font-size: 20px; font-weight: 700">Sentiment classifier</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-2)">The review is embedded with the same <code>gte-small</code> encoder, then a softmax (multinomial logistic-regression) layer we trained on labeled Amazon product reviews (1–2 stars negative, 3 neutral, 4–5 positive) turns the vector into three scores.</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-2)">This is transfer learning: the encoder stays frozen and only 384 × 3 weights plus 3 biases were learned. Softmax turns the scores into probabilities for negative, neutral and positive; the confidence is the top probability.</p>
+        </li>
+      </ol>
+      <div style="border-radius: 20px; padding: 2px; background: linear-gradient(90deg, #FF2E93, #B026FF, #00E5FF)">
+        <div id="model-info" style="background: var(--card-alt); border-radius: 18px; padding: 24px 28px; display: flex; flex-direction: column; gap: 16px">
+          <h3 style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-2)">Models</h3>
+          <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px 32px; font-size: 15px; line-height: 1.55; color: var(--text-2)">
+            <li style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+              <strong style="color: var(--text)">Search: gte-small</strong>
+              <span>Sentence encoder, 384-dim embeddings. int8 ONNX port <code style="overflow-wrap: anywhere">Xenova/gte-small</code>, ~34 MB, loads with the page.</span>
+            </li>
+            <li style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+              <strong style="color: var(--text)">Sentiment: softmax head on gte-small</strong>
+              <span>Trained in the browser on SetFit/amazon_reviews_multi_en; weights are a few KB of static JSON, fetched the first time you use it. <span id="sentiment-metrics">Held-out test (900 reviews, chance 33%): 69.2% accuracy, macro-F1 0.69. Neutral is hardest (F1 0.57 vs 0.76 negative, 0.75 positive).</span></span>
+            </li>
+            <li style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+              <strong style="color: var(--text)">Runtime</strong>
+              <span>Transformers.js 3.8.1 on ONNX Runtime Web (WebAssembly), running client-side. Library from jsDelivr, weights from the Hugging Face Hub, both cached by your browser.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+    <!-- FOOTER -->
+  <footer style="background: var(--bg); padding: 80px 24px 40px; border-top: 1px solid var(--border)">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+      <div style="display: flex; flex-wrap: wrap; gap: 40px">
+        <div style="flex: 2 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+          <span style="display: flex; align-items: center; gap: 12px">
+            <svg aria-hidden="true" width="42" height="42" viewBox="0 0 40 40"><defs><linearGradient id="lgFoot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E93"></stop><stop offset="0.5" stop-color="#B026FF"></stop><stop offset="1" stop-color="#00E5FF"></stop></linearGradient></defs><rect x="1" y="1" width="38" height="38" rx="12" fill="url(#lgFoot)"></rect><path d="M11 16.5 L15.5 11 H24.5 L29 16.5 L20 30 Z" fill="#FFFFFF"></path><path d="M11 16.5 H29 M15.5 11 L18 16.5 L20 30 L22 16.5 L24.5 11" fill="none" stroke="#B026FF" stroke-width="1.3" stroke-linejoin="round"></path><path d="M31 5.5 l1 2.5 l2.5 1 l-2.5 1 l-1 2.5 l-1 -2.5 l-2.5 -1 l2.5 -1 z" fill="#FFD23F"></path></svg>
+            <span style="display: flex; flex-direction: column; line-height: 1; gap: 3px"><span style="font-size: 10px; font-weight: 700; letter-spacing: 0.32em; color: var(--text-3)">THE</span><span style="font-family: 'DM Serif Display', serif; font-size: 25px">Headie <span style="font-style: italic">Bazaar</span></span></span>
+          </span>
+          <p style="margin: 0; font-size: 15px; color: var(--text-3); line-height: 1.6">Handmade festival fits, made by the rave fam.</p>
+          <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="display: flex; flex-direction: column; gap: 8px; max-width: 380px">
+            <input type="hidden" name="form-name" value="newsletter">
+            <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+            <label for="newsletter" style="font-size: 14px; color: var(--text-2)">Maker tips, festival drop dates and seller news</label>
+            <div style="display: flex; gap: 8px">
+              <input id="newsletter" name="email" type="email" required autocomplete="email" placeholder="you@email.com" style="flex: 1; min-width: 0; height: 48px; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); padding: 0 14px; font: 400 15px Inter, sans-serif">
+              <button type="submit" style="height: 48px; padding: 0 18px; border-radius: 12px; border: 0; background: #D81B7A; color: #FFFFFF; font: 600 15px Inter, sans-serif; cursor: pointer">Subscribe</button>
+            </div>
+          </form>
+        </div>
+        <nav aria-label="Sell" style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+          <span style="font-weight: 700; margin-bottom: 4px">Sell</span>
+          <a href="index.html#open" style="text-decoration: none; color: var(--text-3)">Open Your Shop</a><a href="index.html#how" style="text-decoration: none; color: var(--text-3)">How It Works</a><a href="index.html#fees" style="text-decoration: none; color: var(--text-3)">Fees</a><a href="index.html#calc" style="text-decoration: none; color: var(--text-3)">Fee Calculator</a>
+        </nav>
+        <nav aria-label="Shop" style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+          <span style="font-weight: 700; margin-bottom: 4px">Shop</span>
+          <a href="find-your-fit.html" style="text-decoration: none; color: var(--text-3)">Find Your Fit</a><a href="#shop" style="text-decoration: none; color: var(--text-3)">Browse Fits</a><a href="#shop" style="text-decoration: none; color: var(--text-3)">Festival Collections</a><a href="#shop" style="text-decoration: none; color: var(--text-3)">New Drops</a>
+        </nav>
+        <nav aria-label="Community" style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+          <span style="font-weight: 700; margin-bottom: 4px">Community</span>
+          <a href="index.html#stories" style="text-decoration: none; color: var(--text-3)">Maker Stories</a><a href="#blog" style="text-decoration: none; color: var(--text-3)">Blog</a><a href="#help" style="text-decoration: none; color: var(--text-3)">Help Center</a><a href="#contact" style="text-decoration: none; color: var(--text-3)">Contact</a>
+        </nav>
+        <nav aria-label="Legal" style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+          <span style="font-weight: 700; margin-bottom: 4px">Legal</span>
+          <a href="#privacy" style="text-decoration: none; color: var(--text-3)">Privacy Policy</a><a href="#terms" style="text-decoration: none; color: var(--text-3)">Terms of Service</a><a href="#seller" style="text-decoration: none; color: var(--text-3)">Seller Policies</a><a href="#handmade" style="text-decoration: none; color: var(--text-3)">Handmade Policy</a>
+        </nav>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--text-3)">
+        <span>© 2026 The Headie Bazaar</span>
+        <span>Instagram · TikTok · Pinterest · YouTube · Discord</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+<script src="assets/js/main.js"></script>
+<script type="module" src="assets/js/find-your-fit.js"></script>
+</body>
+</html>

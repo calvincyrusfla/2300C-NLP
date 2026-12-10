@@ -1,0 +1,38 @@
+[
+  {
+    "text": "This rhinestone set is absolutely stunning! I got compliments all weekend and not a single crystal fell off, even after dancing for three days straight.",
+    "expected": "positive"
+  },
+  {
+    "text": "Best purchase I made for the season. The faux fur coat kept me warm during the 3am sunrise set and the pockets fit everything I needed. Love it!",
+    "expected": "positive"
+  },
+  {
+    "text": "The LED poi are amazing and the maker was so sweet, she even tucked in a handmade kandi single with my order. Totally recommend this shop.",
+    "expected": "positive"
+  },
+  {
+    "text": "Super disappointed. The chainmail top snagged my hair constantly and two rings popped open on the first night. Not worth the price at all.",
+    "expected": "negative"
+  },
+  {
+    "text": "The so-called waterproof hip pack soaked through in the first storm and ruined my phone. Terrible quality and the seller never answered my messages.",
+    "expected": "negative"
+  },
+  {
+    "text": "Ordered three weeks before the festival and it still has not arrived. When I finally got the hood it smelled like chemicals and the ears were crooked. Awful.",
+    "expected": "negative"
+  },
+  {
+    "text": "Arrived on Thursday. Fits as described.",
+    "expected": "neutral"
+  },
+  {
+    "text": "The hoop is fine for practice. It's lighter than I wanted and the tape scuffs easily, but it does pack small and was a fair price.",
+    "expected": "neutral"
+  },
+  {
+    "text": "The bodysuit fits okay and the color is close to the photos. Shipping took longer than promised, though it arrived before the festival.",
+    "expected": "neutral"
+  }
+]
